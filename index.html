@@ -9,12 +9,8 @@
 <body>
     <nav>
         <ul>
-            <li>
-                <a href="index.html">Informações</a>
-            </li>
-            <li>
-                <a href="tickets.html">Passagens</a>
-            </li>
+           <li><a href="quemsomos.html">Quem Somos</a></li>
+         
             <li>
                 <a href="contact.html">Contato</a>
             </li>
@@ -24,16 +20,58 @@
         <div class="center"> 
          <img src="./VSCODE/IMG/Paisagem.png">
         </div>
-        <h1>Viagens em toda cidade de São Paulo!</h1>
+        <h1>Viagens em Cabo Frio!!</h1>
      <div class="texto">
 
-<h2>Leo Taturismo - Nosso objetivo:</h2>
+<header class="hero">
 
-<p>• Organizaremos as informações dos nossos clientes de forma prática e segura.</p>
-<p>• Realizaremos excursões para praias de São Paulo a cada 3 meses.</p>
-<p>• Limitaremos cada viagem a no máximo 30 passageiros para garantir uma melhor organização.</p>
-<p>• Disponibilizaremos um sistema de cadastro por link para facilitar a inscrição dos clientes.</p>
-<p>• Enviaremos e-mails automáticos ao proprietário sobre novos cadastros e possíveis problemas de lotação.</p>
-</div>
+    <h2>Conheça a Leo Taturismo:</h2>
 
+    <p>
+        Sua próxima aventura começa aqui! Organizamos excursões para praias,
+        cidades turísticas e destinos especiais do estado de São Paulo,
+        oferecendo conforto, segurança e praticidade para todos os passageiros.
+    </p>
+
+    <p>
+        Viaje com tranquilidade, conheça novos lugares e aproveite momentos
+        inesquecíveis ao lado de pessoas especiais com ofertas que cabem no seu bolso!
+    </p>
+
+
+</header>
+<section class="cadastro">
+
+    <h2>Cadastre-se para receber informações</h2>
+
+    <form id="formCadastro">
+
+        <input
+            type="text"
+            id="nome"
+            placeholder="Digite seu nome"
+            required
+        >
+<input
+    type="text"
+    id="telefone"
+    placeholder="Digite seu telefone"
+    maxlength="11"
+    oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+    required
+>
+
+        <button type="submit">
+            Cadastrar
+        </button>
+
+    </form>
+
+    <p id="mensagem"></p>
+
+</section>
+
+   
+</body>
+</html>
 
